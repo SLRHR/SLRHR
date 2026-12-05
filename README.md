@@ -3,7 +3,7 @@
   <p><a href="https://slhr.info/"><strong>Portfolio ↗</strong></a> · <a href="https://slhr.info/#bounty">Research Archive ↗</a> · <a href="https://dreamhack.io/users/81132">Dreamhack ↗</a></p>
 </div>
 
-I am a software vulnerability researcher. As an ethical white hat hacker, I am committed to responsibly reporting the vulnerabilities I discover and working to maintain a secure cyber ecosystem.
+I am a software vulnerability researcher. As an ethical white hat hacker, I am committed to responsibly reporting the vulnerabilities I discover and contributing to a secure cyber ecosystem.
 
 ## Research
 
