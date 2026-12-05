@@ -1,11 +1,11 @@
 <div align="center">
   <img src="https://slhr.info/profile-avatar.png" width="104" alt="SLHR 캐릭터">
-  <h1>송형록 · SLRHR</h1>
+  <h1>Song Hyeong Rok · SLRHR</h1>
   <p>Security Researcher</p>
   <p><a href="https://slhr.info/"><strong>slhr.info</strong></a> · <a href="https://dreamhack.io/users/81132">Dreamhack</a></p>
 </div>
 
-I’m a security researcher. I look for vulnerabilities in open-source software and write about what I found and how it was fixed.
+I am a software vulnerability researcher. As an ethical white hat hacker, I am committed to responsibly reporting the vulnerabilities I discover and working to maintain a secure cyber ecosystem.
 
 ## Research
 
