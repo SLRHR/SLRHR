@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 170" role="img" aria-labelledby="title">
+  <title id="title">Song Hyeong Rok · SLRHR — Security Researcher</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1d2217" stroke-width="1"/>
+    </pattern>
+    <clipPath id="typing" clipPathUnits="userSpaceOnUse">
+      <rect class="reveal" x="0" y="-35" width="472" height="46"/>
+    </clipPath>
+  </defs>
+  <style>
+    .reveal { animation: typing 9s infinite; }
+    .caret { animation: cursor 9s infinite, blink 1s step-end infinite; }
+    @keyframes typing {
+      0% { width: 0; animation-timing-function: steps(23, end); }
+      24%, 70% { width: 472px; animation-timing-function: steps(23, end); }
+      92%, 100% { width: 0; }
+    }
+    @keyframes cursor {
+      0% { transform: translateX(0); animation-timing-function: steps(23, end); }
+      24%, 70% { transform: translateX(472px); animation-timing-function: steps(23, end); }
+      92%, 100% { transform: translateX(0); }
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { animation: none; width: 472px; }
+      .caret { display: none; }
+    }
+  </style>
+  <rect x="1" y="1" width="718" height="168" rx="4" fill="#090909" stroke="#34372d" stroke-width="2"/>
+  <rect x="3" y="3" width="714" height="164" fill="url(#grid)" opacity=".58"/>
+  <path d="M18 43V18H43 M702 127v25h-25" fill="none" stroke="#c7ff00"/>
+  <path d="M48 48h27" stroke="#c7ff00"/>
+  <text x="86" y="53" fill="#c7ff00" font-family="monospace" font-size="14" letter-spacing="2">SECURITY RESEARCHER</text>
+  <g transform="translate(48 108)">
+    <text clip-path="url(#typing)" textLength="472" lengthAdjust="spacingAndGlyphs" fill="#f4f4ef" font-family="monospace" font-size="32" font-weight="700">Song Hyeong Rok · SLRHR</text>
+    <rect class="caret" x="3" y="-27" width="3" height="33" fill="#c7ff00"/>
+  </g>
+  <text x="48" y="143" fill="#a8aa9f" font-family="monospace" font-size="12" letter-spacing="2">SLHR.INFO / RESEARCH ARCHIVE</text>
+</svg>
