@@ -9,10 +9,10 @@ I am a software vulnerability researcher. As an ethical white hat hacker, I am c
 
 | 제품 | CVE |
 | --- | --- |
-| envd | [CVE-2026-128079](https://slhr.info/bounty-envd-requirements.html) |
-| HortusFox | [CVE-2026-134034](https://slhr.info/bounty-hortusfox-sqli.html) |
-| HortusFox | [CVE-2026-135387](https://slhr.info/bounty-hortusfox-csrf.html) |
-| Fastify | [CVE-2026-120216](https://slhr.info/bounty-fastify-handler-timeout.html) |
+| envd | [CVE-2026-128079](https://www.cve.org/CVERecord?id=CVE-2026-128079) |
+| HortusFox | [CVE-2026-134034](https://www.cve.org/CVERecord?id=CVE-2026-134034) |
+| HortusFox | [CVE-2026-135387](https://www.cve.org/CVERecord?id=CVE-2026-135387) |
+| Fastify | [CVE-2026-120216](https://www.cve.org/CVERecord?id=CVE-2026-120216) |
 | Traefik | [CVE-2026-137478](https://www.cve.org/CVERecord?id=CVE-2026-137478) |
 
 ## CTF & Contest
