@@ -13,6 +13,7 @@ I am a software vulnerability researcher. As an ethical white hat hacker, I am c
 | HortusFox | [CVE-2026-134034](https://slhr.info/bounty-hortusfox-sqli.html) |
 | HortusFox | [CVE-2026-135387](https://slhr.info/bounty-hortusfox-csrf.html) |
 | Fastify | [CVE-2026-120216](https://slhr.info/bounty-fastify-handler-timeout.html) |
+| Traefik | [CVE-2026-137478](https://www.cve.org/CVERecord?id=CVE-2026-137478) |
 
 ## CTF & Contest
 
