@@ -9,10 +9,10 @@ I am a software vulnerability researcher. As an ethical white hat hacker, I am c
 
 | 제품 | CVE |
 | --- | --- |
+| [Fastify](https://github.com/fastify/fastify) | [CVE-2026-120216](https://www.cve.org/CVERecord?id=CVE-2026-120216) |
 | [envd](https://github.com/tensorchord/envd) | [CVE-2026-128079](https://www.cve.org/CVERecord?id=CVE-2026-128079) |
 | [HortusFox](https://github.com/danielbrendel/hortusfox-web) | [CVE-2026-134034](https://www.cve.org/CVERecord?id=CVE-2026-134034) |
 | [HortusFox](https://github.com/danielbrendel/hortusfox-web) | [CVE-2026-135387](https://www.cve.org/CVERecord?id=CVE-2026-135387) |
-| [Fastify](https://github.com/fastify/fastify) | [CVE-2026-120216](https://www.cve.org/CVERecord?id=CVE-2026-120216) |
 | [Traefik](https://github.com/traefik/traefik) | [CVE-2026-137478](https://www.cve.org/CVERecord?id=CVE-2026-137478) |
 
 ## CTF & Contest
