@@ -5,7 +5,7 @@
 
 I am a software vulnerability researcher. As an ethical white hat hacker, I am committed to responsibly reporting the vulnerabilities I discover and contributing to a secure cyber ecosystem.
 
-## Research
+## Vulnerability Research
 
 | Product | CVE |
 | --- | --- |
