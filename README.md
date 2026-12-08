@@ -7,7 +7,7 @@ I am a software vulnerability researcher. As an ethical white hat hacker, I am c
 
 ## Research
 
-| 제품 | CVE |
+| Product | CVE |
 | --- | --- |
 | [Fastify](https://github.com/fastify/fastify) | [CVE-2026-120216](https://www.cve.org/CVERecord?id=CVE-2026-120216) |
 | [envd](https://github.com/tensorchord/envd) | [CVE-2026-128079](https://www.cve.org/CVERecord?id=CVE-2026-128079) |
